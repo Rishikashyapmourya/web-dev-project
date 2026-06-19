@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>excersice-8</title>
+    <style>
+        .container{
+            background-color: blue;
+            height: 80vh;
+            width: 80vw;
+            position: relative;
+        }
+        .box{
+            background-color: red;
+            height: 60px;
+            width: 60px;
+            border-radius:75px ;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            animation: animation-x 4s linear infinite,
+        animation-y 2s ease-out infinite alternate; 
+    }
+
+            @keyframes animation-x {
+      from {
+        left: 0;
+      }
+      to {
+        left: 100%;
+      }
+    }
+        @keyframes animation-y {
+      from {
+        bottom: 0;
+      }
+      to {
+        bottom: 100%;
+      }
+    }
+
+
+
+    </style>
+
+</head>
+<body>
+    <div class="class container">
+        <div class="class box">
+
+        </div>
+    </div>
+    
+</body>
+</html>

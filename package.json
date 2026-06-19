@@ -1,0 +1,19 @@
+{
+  "name": "netflix",
+  "version": "1.0.0",
+  "description": "this is netflix clone for my app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "netflix",
+    "movie"
+  ],
+  "author": "rishi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "devDependencies": {}
+}
